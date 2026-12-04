@@ -1,0 +1,5 @@
+node_modules/
+dist/
+# local tooling and scratch scripts
+.claude/
+dbg.mjs
