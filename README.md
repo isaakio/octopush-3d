@@ -224,3 +224,7 @@ src/
   ui/                  HUD, menus, settings schema, Teams & players screen, CSS
 tests/                 headless tests (npm test) and match simulation
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Isaak Campbell
